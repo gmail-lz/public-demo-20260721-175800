@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Demo</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(135deg, #f6f9fc, #dce6ff);
+      }
+      .card {
+        background: white;
+        color: #111827;
+        padding: 24px;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.1);
+        width: min(420px, 90vw);
+      }
+      h1 { margin-top: 0; }
+      button {
+        border: none;
+        border-radius: 12px;
+        padding: 10px 14px;
+        background: #2563eb;
+        color: white;
+        cursor: pointer;
+      }
+      button:hover { opacity: 0.9; }
+      .muted { color: #6b7280; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>🚀 Public Demo</h1>
+      <p id="time" class="muted"></p>
+      <p>按钮点击次数：<strong id="count">0</strong></p>
+      <button id="btn">点我 +1</button>
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>
